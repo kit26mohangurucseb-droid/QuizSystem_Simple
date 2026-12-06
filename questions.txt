@@ -1,0 +1,12 @@
+Which operator is used to access members through a pointer?|.|->|::|&|2
+Which symbol is used for inheritance in C++?|:|->|::|=>|1
+Which of these is NOT an OOP concept?|Encapsulation|Polymorphism|Compilation|Inheritance|3
+Default access specifier of a class is?|public|private|protected|friend|2
+Which feature gives runtime polymorphism?|Inline function|Virtual function|Macro|Template|2
+Which header file is needed for cout?|<stdio.h>|<iostream>|<string>|<conio.h>|2
+A constructor has which return type?|int|void|No return type|bool|3
+Binding data and functions together is called?|Inheritance|Abstraction|Encapsulation|Polymorphism|3
+Which block handles an exception?|try|catch|throw|finally|2
+A class with a pure virtual function is called?|Final class|Static class|Abstract class|Friend class|3
+what is c++|oops|language|none|1 and 2|4
+what is your name|guru|mohan|none|1&2|4
